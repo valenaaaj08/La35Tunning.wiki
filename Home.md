@@ -55,7 +55,7 @@ La inspiración visual y de jugabilidad es el género drag racing arcade, simila
 
 **1.1 Objetivo**
 
-Desarrollar un videojuego de carreras de aceleración (drag racing) en 2D, con vista lateral y perspectiva de cámara fija, que permita el enfrentamiento multijugador online entre dos jugadores en tiempo real. El juego será desarrollado en C\# utilizando el framework MonoGame 3.8.1 sobre la plataforma .NET 8\. El juego utilizará una arquitectura cliente-servidor para coordinar y validar carreras entre dos jugadores en red local. Como alcance deseable, se incorporará persistencia de datos mediante perfiles de usuario, saldos, autos y piezas almacenados en una base de datos. 
+Desarrollar un videojuego de carreras de aceleración (drag racing) en 2D, con vista lateral y perspectiva de cámara fija, que permita el enfrentamiento multijugador online entre dos jugadores en tiempo real. El juego será desarrollado en C\# utilizando el framework MonoGame 3.8.* sobre la plataforma .NET 8\. El juego utilizará una arquitectura cliente-servidor para coordinar y validar carreras entre dos jugadores en red local. Como alcance deseable, se incorporará persistencia de datos mediante perfiles de usuario, saldos, autos y piezas almacenados en una base de datos. 
 
 El objetivo integra los siguientes aspectos técnicos y de diseño:
 
